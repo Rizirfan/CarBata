@@ -1,0 +1,2 @@
+-keep class com.carbata.app.data.local.entity.** { *; }
+-keep class com.carbata.app.data.local.dao.** { *; }
